@@ -5,8 +5,8 @@
 <div align="center">
   Time zone: <code>GMT-3</code> <br>
   I am a full-stack developer, I create games, websites and Discord bots. <br>
-  I live in <img style="height: 1em; vertical-align: middle;" src="argentina.svg" /> Argentina, my primary language is Spanish but I also know English!
-  I am a furry protogen tung tung tung sahur. Tim Cook is my friend (fact checked in Apple's website.) and I like ohio apples.
+  I live in <img style="height: 1em; vertical-align: middle;" src="argentina.svg" /> Argentina, my primary language is Spanish but I also know English! <br>
+  Tim Cook is my friend (fact checked in Apple's website.)
 </div>
 
 <br />
